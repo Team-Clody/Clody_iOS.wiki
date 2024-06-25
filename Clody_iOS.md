@@ -12,7 +12,6 @@
 2. 작업이 끝난 후 Pull Request를 통해 2개의 Approve를 받은 브랜치를 `develop`에 merge합니다.
 3. Release Version을 업데이트할 때 `main` 브랜치를 사용합니다.
 
-!https://prod-files-secure.s3.us-west-2.amazonaws.com/2a65dd92-1694-460a-a843-42f41adf38d8/5863e3e5-d690-4a44-b7a2-68d966cacdaf/gitbranch.png
 
 ### Branch Role
 
@@ -140,6 +139,5 @@ ex. [Feat/#12] Home - 서치바 레이아웃
 
 ## 5️⃣ Code Review
 
-!https://prod-files-secure.s3.us-west-2.amazonaws.com/2a65dd92-1694-460a-a843-42f41adf38d8/8b6b09df-b126-47f1-9dde-abd4d91164fe/Untitled.png
-
-!https://prod-files-secure.s3.us-west-2.amazonaws.com/2a65dd92-1694-460a-a843-42f41adf38d8/e8723fcb-fd87-4457-a72b-fe7bc1deff98/Untitled.png
+![Untitled](https://github.com/Team-Clody/Clody_iOS/assets/95562494/5cb90c6e-f403-4fae-8bef-800ad72c2583)
+![Untㅈtled](https://github.com/Team-Clody/Clody_iOS/assets/95562494/613a43fe-2a5a-4438-8c71-d33424142052)
