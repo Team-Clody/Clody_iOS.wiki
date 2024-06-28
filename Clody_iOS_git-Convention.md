@@ -2,6 +2,8 @@
 
 > default 브랜치 : develop
 > 
+<img width="633" alt="스크린샷 2024-06-28 오후 2 24 18" src="https://github.com/Team-Clody/Clody_iOS/assets/95562494/f5db4007-29e1-4679-964c-e70cf2eb6927">
+
 
 ### Branch 전략
 
