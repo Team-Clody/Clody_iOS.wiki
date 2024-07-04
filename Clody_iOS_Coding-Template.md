@@ -186,37 +186,37 @@ final class [Name]ViewModel: ViewModelType {
 ```swift
 ├── Application
 │   ├── Appdelegate
-│   ├── SceneDelegate
+│   └── SceneDelegate
 ├── Global
 │   ├── Extensions
 │   ├── Literals
 │   │   ├── Literal
-│   │   ├── String
+│   │   └──String
 │   ├── Protocols
 │   ├── Resources
 │   │   ├── Font
 │   │   ├── Assets
-│   │   ├── Info.plist
-│   ├── SupportingFiles
-│   │   ├── Base
-├───├───├───── LaunchScreen
+│   │   └── Info.plist
+│   └── SupportingFiles
+│       └── Base
+│           └── LaunchScreen
 ├── Network
 │   ├── Base
 │   │   ├── BaseTargetType.swift
 │   │   ├── GeneralResponse.swift
-│   │   ├── ... (기본 네트워크 세팅 파일)
+│   │   └── ... (기본 네트워크 세팅 파일)
 │   ├── Environment
-│   │   ├── Config
+│   │   └── Config
 │   ├── MoyaTarget
-│   ├── Service
-├── Presentation 
-│   ├── Base
-│   ├── Common
-│   │   ├── Component
-│   ├── Home
-│   │   ├── ViewControllers
-│   │   ├── Views
-│   │   ├── Models
-├───├───├── ViewModels
-├───├───├── Cells
+│   └── Service
+└── Presentation 
+    ├── Common
+    │   ├── Base
+    │   └── Component
+    └── Home
+        ├── ViewControllers
+        ├── Views
+        ├── Models
+        ├── ViewModels
+        └── Cells
 ```
