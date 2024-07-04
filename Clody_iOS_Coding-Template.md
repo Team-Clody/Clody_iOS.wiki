@@ -6,7 +6,6 @@ import UIKit
 
 import RxCocoa
 import RxSwift
-import SnapKit
 import Then
 
 final class [Name]ViewController: UIViewController {
@@ -43,8 +42,18 @@ final class [Name]ViewController: UIViewController {
 private extension SaveCompleteViewController {
 
     func bindViewModel() {
-        viewModel.isLoginButtonEnabled
-            .bind(to: loginButton.rx.isEnabled)
+        /// 예시입니다. 참고한 후 삭제해주세요.
+        let input = LoginViewModel.Input(
+            appleLoginButtonTapEvent: appleLoginButton.rx.tap.asSignal(),
+            kakaoLoginButtonTapEvent: kakaoLoginButton.rx.tap.asSignal()
+        )
+        
+        let output = viewModel.transform(from: input, disposeBag: disposeBag)
+        
+        output.pushViewController
+            .drive(onNext: { [weak self] in
+                self?.navigationController?.pushViewController(UIViewController(), animated: true)
+            })
             .disposed(by: disposeBag)
     }
 
@@ -150,14 +159,24 @@ protocol ViewModelType {
 final class [Name]ViewModel: ViewModelType {
 
     struct Input {
+        let appleLoginButtonTapEvent: Signal<Void>
+        let kakaoLoginButtonTapEvent: Signal<Void>
     }
-
+    
     struct Output {
+        let pushViewController: Driver<Void>
     }
     
     func transform(from input: Input, disposeBag: DisposeBag) -> Output {
-        let output = Output()
-        return output
+        /// 예시입니다. 참고한 후 삭제해주세요.
+        let pushViewController = BehaviorRelay<Void>
+            .merge(
+                input.appleLoginButtonTapEvent.asObservable(),
+                input.kakaoLoginButtonTapEvent.asObservable()
+            )
+            .asDriver(onErrorJustReturn: Void())
+        
+        return Output(pushViewController: pushViewController)
     }
 }
 ```
