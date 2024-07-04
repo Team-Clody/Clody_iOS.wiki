@@ -78,6 +78,8 @@ private extension SaveCompleteViewController {
 ```swift
 import UIKit
 
+import SnapKit
+
 class BaseView: UIView {
     
     override init(frame: CGRect) {
